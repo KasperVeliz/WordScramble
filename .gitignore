@@ -1,0 +1,42 @@
+## Build Products
+build/
+*.bbl
+*.blg
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.pdf.log
+*.synctex.gz
+*.toc
+*.out
+*.dvi
+*.ps
+
+## General Xcode Project files
+.DS_Store
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xcworkspace
+!default.xcworkspace
+xcuserdata
+!default.xcuserdata
+
+## Generated Xcode workspaces for Swift Package Manager
+.swiftpm/xcode/package.xcworkspace/
+!default.xcworkspace/
+.swiftpm/xcode/xcuserdata/
+
+## Swift Package Manager build artifacts (if not using Xcode)
+.build/
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
